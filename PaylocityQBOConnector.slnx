@@ -1,0 +1,30 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="CleanArchitecture.nuspec" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/PaylocityQBOConnector.AspireHost/PaylocityQBOConnector.AspireHost.csproj" />
+    <Project Path="src/PaylocityQBOConnector.ServiceDefaults/PaylocityQBOConnector.ServiceDefaults.csproj" />
+    <Project Path="src/PaylocityQBOConnector.Core/PaylocityQBOConnector.Core.csproj" />
+    <Project Path="src/PaylocityQBOConnector.Infrastructure/PaylocityQBOConnector.Infrastructure.csproj" />
+    <Project Path="src/PaylocityQBOConnector.UseCases/PaylocityQBOConnector.UseCases.csproj" />
+    <Project Path="src/PaylocityQBOConnector.Web/PaylocityQBOConnector.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PaylocityQBOConnector.FunctionalTests/PaylocityQBOConnector.FunctionalTests.csproj">
+      <BuildDependency Project="src/PaylocityQBOConnector.Web/PaylocityQBOConnector.Web.csproj" />
+    </Project>
+    <Project Path="tests/PaylocityQBOConnector.IntegrationTests/PaylocityQBOConnector.IntegrationTests.csproj">
+      <BuildDependency Project="src/PaylocityQBOConnector.Infrastructure/PaylocityQBOConnector.Infrastructure.csproj" />
+    </Project>
+    <Project Path="tests/PaylocityQBOConnector.UnitTests/PaylocityQBOConnector.UnitTests.csproj" />
+  </Folder>
+</Solution>

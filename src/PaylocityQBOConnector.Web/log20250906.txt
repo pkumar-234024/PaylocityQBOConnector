@@ -1,0 +1,40 @@
+2025-09-06 00:28:40.601 +05:30 [INF] Registered 5 endpoints in 7,282 milliseconds.
+2025-09-06 00:28:44.890 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-09-06 00:28:45.091 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Contributors" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Contributors" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Status" INTEGER NOT NULL,
+    "PhoneNumber_CountryCode" TEXT NULL,
+    "PhoneNumber_Number" TEXT NULL,
+    "PhoneNumber_Extension" TEXT NULL
+);
+2025-09-06 00:28:45.538 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Contributors" AS "c")
+2025-09-06 00:28:45.865 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 7), @p1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Contributors" ("Name", "Status")
+VALUES (@p0, @p1)
+RETURNING "Id";
+2025-09-06 00:28:45.893 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Contributors" ("Name", "Status")
+VALUES (@p0, @p1)
+RETURNING "Id";
+2025-09-06 00:28:46.534 +05:30 [INF] Now listening on: https://localhost:57679
+2025-09-06 00:28:46.547 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2025-09-06 00:28:46.751 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 00:28:46.753 +05:30 [INF] Hosting environment: Development
+2025-09-06 00:28:46.755 +05:30 [INF] Content root path: D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.Web
+2025-09-06 00:29:09.986 +05:30 [INF] Request starting HTTP/2 GET https://localhost:57679/ - null null
+2025-09-06 00:29:10.421 +05:30 [INF] Request finished HTTP/2 GET https://localhost:57679/ - 404 0 null 477.1907ms
+2025-09-06 00:29:10.434 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:57679/, Response status code: 404
+2025-09-06 00:29:14.389 +05:30 [INF] Request starting HTTP/2 GET https://localhost:57679/swagger/index.html - null null
+2025-09-06 00:29:14.462 +05:30 [INF] Request finished HTTP/2 GET https://localhost:57679/swagger/index.html - 200 null text/html; charset=utf-8 73.6405ms
+2025-09-06 00:29:14.537 +05:30 [INF] Request starting HTTP/2 GET https://localhost:57679/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 00:29:14.556 +05:30 [INF] Request finished HTTP/2 GET https://localhost:57679/_framework/aspnetcore-browser-refresh.js - 200 16535 application/javascript; charset=utf-8 19.8343ms
+2025-09-06 00:29:14.633 +05:30 [INF] Request starting HTTP/2 GET https://localhost:57679/_vs/browserLink - null null
+2025-09-06 00:29:14.823 +05:30 [INF] Request finished HTTP/2 GET https://localhost:57679/_vs/browserLink - 200 null text/javascript; charset=UTF-8 191.1022ms
+2025-09-06 00:29:15.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:57679/swagger/v1/swagger.json - null null
+2025-09-06 00:29:15.524 +05:30 [INF] Request finished HTTP/2 GET https://localhost:57679/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 204.9672ms

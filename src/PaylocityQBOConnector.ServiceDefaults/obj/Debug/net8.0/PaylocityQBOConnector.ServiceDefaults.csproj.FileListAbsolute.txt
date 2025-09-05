@@ -1,0 +1,12 @@
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\bin\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.deps.json
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\bin\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.dll
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\bin\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.pdb
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.csproj.AssemblyReference.cache
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.AssemblyInfoInputs.cache
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.AssemblyInfo.cs
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.csproj.CoreCompileInputs.cache
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.dll
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\refint\PaylocityQBOConnector.ServiceDefaults.dll
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\PaylocityQBOConnector.ServiceDefaults.pdb
+D:\F\mine\gitgolder\PaylocityQBOConnector\src\PaylocityQBOConnector.ServiceDefaults\obj\Debug\net8.0\ref\PaylocityQBOConnector.ServiceDefaults.dll
