@@ -1,6 +1,0 @@
-{
-  "PaylocityQBOConnector.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\F\\mine\\gitgolder\\PaylocityQBOConnector\\src\\PaylocityQBOConnector.Core",
-  "PaylocityQBOConnector.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\F\\mine\\gitgolder\\PaylocityQBOConnector\\src\\PaylocityQBOConnector.Infrastructure",
-  "PaylocityQBOConnector.UnitTests, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\F\\mine\\gitgolder\\PaylocityQBOConnector\\tests\\PaylocityQBOConnector.UnitTests",
-  "PaylocityQBOConnector.UseCases, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\F\\mine\\gitgolder\\PaylocityQBOConnector\\src\\PaylocityQBOConnector.UseCases"
-}

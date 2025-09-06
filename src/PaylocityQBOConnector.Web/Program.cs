@@ -1,4 +1,5 @@
-﻿using PaylocityQBOConnector.UseCases.Contributors.Create;
+﻿using PaylocityQBOConnector.BackgroundServices;
+using PaylocityQBOConnector.UseCases.Contributors.Create;
 using PaylocityQBOConnector.Web.Configurations;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -17,6 +18,9 @@ var appLogger = new SerilogLoggerFactory(logger)
 
 builder.Services.AddOptionConfigs(builder.Configuration, appLogger, builder);
 builder.Services.AddServiceConfigs(appLogger, builder);
+
+//Register your Scheduler Service
+//builder.Services.AddHostedService<DataSchedulerService>();
 
 
 builder.Services.AddFastEndpoints()

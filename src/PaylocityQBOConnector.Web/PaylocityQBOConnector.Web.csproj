@@ -24,6 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\PaylocityQBOConnector.BackgroundServices\PaylocityQBOConnector.BackgroundServices.csproj" />
     <ProjectReference Include="..\PaylocityQBOConnector.Infrastructure\PaylocityQBOConnector.Infrastructure.csproj" />
     <ProjectReference Include="..\PaylocityQBOConnector.UseCases\PaylocityQBOConnector.UseCases.csproj" />
     <ProjectReference Include="..\PaylocityQBOConnector.ServiceDefaults\PaylocityQBOConnector.ServiceDefaults.csproj" />
